@@ -1,0 +1,376 @@
+/* Citation banner */
+.citationBanner {
+  background: linear-gradient(135deg, rgba(99,102,241,0.08), rgba(14,165,233,0.06));
+  border: 1px solid rgba(99,102,241,0.25);
+  border-radius: 14px;
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.citationBannerLabel {
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 1.25rem;
+}
+
+.citationMetrics {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.citationMetric {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.citationVal {
+  font-size: 1.6rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.citationLabel {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.citationNote {
+  font-size: 0.65rem;
+  color: var(--dim);
+}
+
+.citationInsight {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.65;
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+}
+
+.citationInsight strong {
+  color: var(--accent);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.pubRow {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 1.25rem;
+  padding: 1.1rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+
+.pubRow:last-child {
+  border-bottom: none;
+}
+
+.pubRow:hover {
+  background: var(--card);
+}
+
+.bookRow {
+  background: rgba(14,165,233,0.05);
+  border-left: 3px solid var(--accent2);
+}
+
+.highCiteRow {
+  background: rgba(99,102,241,0.04);
+  border-left: 3px solid var(--accent);
+}
+
+.citeBadge {
+  font-size: 0.65rem;
+  font-weight: 800;
+  background: rgba(16,185,129,0.15);
+  color: var(--green);
+  border: 1px solid rgba(16,185,129,0.3);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.pubMeta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  padding-top: 0.1rem;
+}
+
+.pubYear {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.pubType {
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--dim);
+  background: var(--card2);
+  border: 1px solid var(--border);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+}
+
+.pubBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.pubTitle {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.4;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+a.pubTitle:hover {
+  color: var(--accent);
+}
+
+.pubVenue {
+  font-size: 0.75rem;
+  color: var(--accent2);
+  font-style: italic;
+}
+
+.pubRelevance {
+  font-size: 0.75rem;
+  color: var(--dim);
+  line-height: 1.5;
+}
+
+.showMore {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Industry adoption section */
+.adoptionSection {
+  margin: 2.5rem 0;
+  padding: 2rem;
+  background: linear-gradient(135deg, rgba(16,185,129,0.06), rgba(99,102,241,0.05));
+  border: 1.5px solid rgba(16,185,129,0.25);
+  border-radius: 16px;
+}
+
+.adoptionLabel {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--green);
+  margin-bottom: 0.5rem;
+}
+
+.adoptionTitle {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text);
+  margin: 0 0 0.6rem;
+  line-height: 1.4;
+}
+
+.adoptionSub {
+  font-size: 0.8rem;
+  color: var(--text2);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.adoptionGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.adoptionCard {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--green);
+  border-radius: 10px;
+  padding: 1rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.adoptionCardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.adoptionCompany {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.adoptionRole {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.03em;
+  line-height: 1.4;
+  margin-top: 0.1rem;
+}
+
+.adoptionPaperLink {
+  font-size: 0.72rem;
+  color: var(--accent2);
+  text-decoration: none;
+  font-weight: 600;
+  line-height: 1.45;
+  transition: color 0.15s;
+}
+
+.adoptionPaperLink:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.adoptionQuote {
+  font-size: 0.76rem;
+  color: var(--text);
+  line-height: 1.55;
+  margin: 0.25rem 0;
+  padding: 0;
+  border: none;
+  font-style: italic;
+}
+
+.adoptionOutcome {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--green);
+  margin-top: 0.2rem;
+  line-height: 1.4;
+}
+
+.linksRow {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .pubRow {
+    grid-template-columns: 1fr;
+  }
+  .pubMeta {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* Patent block */
+.patentBlock {
+  background: linear-gradient(135deg, rgba(245,158,11,0.07), rgba(99,102,241,0.05));
+  border: 1.5px solid rgba(245,158,11,0.35);
+  border-left: 4px solid var(--gold);
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.patentHeader {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 0.9rem;
+}
+
+.patentIcon {
+  font-size: 1.6rem;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.patentLabel {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  margin-bottom: 0.35rem;
+}
+
+.patentTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.45;
+  margin: 0 0 0.35rem;
+}
+
+.patentMeta {
+  font-size: 0.74rem;
+  color: var(--text2);
+}
+
+.patentStatus {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.patentStatusBadge {
+  font-size: 0.73rem;
+  font-weight: 700;
+  background: rgba(245,158,11,0.15);
+  color: var(--gold);
+  padding: 0.25rem 0.65rem;
+  border-radius: 20px;
+}
+
+.patentCriterion {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(99,102,241,0.1);
+  padding: 0.2rem 0.55rem;
+  border-radius: 20px;
+}
+
+.patentNote {
+  font-size: 0.78rem;
+  color: var(--text2);
+  line-height: 1.6;
+  margin: 0 0 0.6rem;
+}
+
+.patentInventors {
+  font-size: 0.72rem;
+  color: var(--text2);
+  opacity: 0.75;
+  font-style: italic;
+}

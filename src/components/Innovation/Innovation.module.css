@@ -1,0 +1,286 @@
+.yearBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+  padding: 1rem 1.25rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.yearBarLabel {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--dim);
+  white-space: nowrap;
+}
+
+.years {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.yearChip {
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--card2);
+  border: 1px solid var(--border);
+  color: var(--dim);
+}
+
+.yearActive {
+  background: rgba(99,102,241,0.15);
+  border-color: rgba(99,102,241,0.4);
+  color: var(--accent);
+}
+
+.yearBarNote {
+  font-size: 0.68rem;
+  color: var(--dim);
+  margin-left: auto;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 14px;
+  padding: 1.75rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.card:first-child {
+  grid-column: 1 / -1;
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.year {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--dim);
+}
+
+.sectorTags {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.sector {
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.18rem 0.45rem;
+  border-radius: 4px;
+  background: var(--card2);
+  border: 1px solid var(--border2);
+  color: var(--muted);
+}
+
+.cardTitle {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 1.25rem;
+  line-height: 1.35;
+}
+
+.block {
+  margin-bottom: 1rem;
+}
+
+.blockLabel {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+  margin-bottom: 0.35rem;
+}
+
+.blockText {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.outcomes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.outcome {
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  min-width: 100px;
+}
+
+.outcomeNum {
+  font-size: 0.9rem;
+  font-weight: 900;
+}
+
+.outcomeLabel {
+  font-size: 0.7rem;
+  color: var(--muted);
+  margin-top: 0.15rem;
+}
+
+@media (max-width: 800px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .card:first-child {
+    grid-column: 1;
+  }
+}
+
+/* Manager quote */
+.managerQuote {
+  background: linear-gradient(135deg, rgba(16,185,129,0.07), rgba(99,102,241,0.05));
+  border: 1.5px solid rgba(16,185,129,0.3);
+  border-left: 4px solid var(--green);
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.mqLabel {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--green);
+  margin-bottom: 0.75rem;
+}
+
+.mqText {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--text);
+  margin: 0 0 0.65rem;
+  font-style: italic;
+  border: none;
+  padding: 0;
+}
+
+.mqAttrib {
+  font-size: 0.74rem;
+  color: var(--text2);
+  margin: 0;
+}
+
+/* Press section */
+.pressSection {
+  margin-top: 3rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.pressSectionLabel {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.pressSectionTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 1.5rem;
+}
+
+.pressGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.pressCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1rem 1.25rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-decoration: none;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.pressCard:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.pressOutlet {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.pressType {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.pressTitle {
+  font-size: 0.78rem;
+  color: var(--text2);
+  line-height: 1.45;
+  margin: 0.2rem 0;
+}
+
+.pressNote {
+  font-size: 0.7rem;
+  color: var(--muted);
+  line-height: 1.4;
+  font-style: italic;
+}
+
+.pressLink {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent2);
+  margin-top: 0.3rem;
+}

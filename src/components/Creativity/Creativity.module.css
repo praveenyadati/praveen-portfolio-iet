@@ -1,0 +1,241 @@
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+}
+
+.stat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem 0.75rem;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+
+.stat:hover {
+  border-color: var(--accent);
+}
+
+.statVal {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 900;
+  margin-bottom: 0.3rem;
+}
+
+.statVal_green  { color: var(--green); }
+.statVal_accent { color: var(--accent); }
+.statVal_blue   { color: var(--accent2); }
+.statVal_gold   { color: var(--gold); }
+
+.statLabel {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--dim);
+  line-height: 1.4;
+}
+
+/* Subheadings */
+.subhead {
+  font-size: 1rem;
+  font-weight: 800;
+  margin-bottom: 1.25rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.8rem;
+}
+
+/* Influence cards */
+.influenceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.influenceCard {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.influenceCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+}
+
+.bookCard {
+  border-color: rgba(14,165,233,0.4);
+  background: rgba(14,165,233,0.05);
+}
+
+.top24Card {
+  border-color: rgba(245,158,11,0.4);
+  background: rgba(245,158,11,0.05);
+}
+
+.infHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.infYear {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--dim);
+}
+
+.infTags {
+  display: flex;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+}
+
+.infTag {
+  font-size: 0.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.18rem 0.4rem;
+  border-radius: 4px;
+  background: rgba(99,102,241,0.12);
+  border: 1px solid rgba(99,102,241,0.2);
+  color: var(--accent);
+}
+
+.infTitle {
+  font-size: 0.92rem;
+  font-weight: 800;
+  margin-bottom: 0.6rem;
+  line-height: 1.4;
+}
+
+.infImpact {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.infLink {
+  margin-top: 0.75rem;
+  font-size: 0.75rem !important;
+  padding: 0.35rem 0.8rem !important;
+}
+
+/* Timeline */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 3rem;
+}
+
+.timelineRow {
+  display: grid;
+  grid-template-columns: 48px 1fr 1fr 32px;
+  align-items: center;
+  gap: 1rem;
+}
+
+.timelineYear {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--accent);
+  text-align: right;
+}
+
+.timelineBar {
+  height: 8px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.timelineFill {
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  min-width: 8%;
+}
+
+.timelinePubs {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.timelineCount {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--green);
+  text-align: right;
+}
+
+/* Book Feature */
+.bookFeature {
+  background: linear-gradient(135deg, rgba(14,165,233,0.08), rgba(99,102,241,0.08));
+  border: 1px solid rgba(14,165,233,0.25);
+  border-radius: 16px;
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.bookBadge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent2);
+  background: rgba(14,165,233,0.12);
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.bookTitle {
+  font-size: 1.35rem;
+  font-weight: 900;
+  margin-bottom: 0.75rem;
+}
+
+.bookDesc {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.75;
+  max-width: 640px;
+  margin: 0 auto 1.5rem;
+}
+
+.bookCtas {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .influenceGrid {
+    grid-template-columns: 1fr;
+  }
+  .timelineRow {
+    grid-template-columns: 40px 1fr 40px;
+  }
+  .timelinePubs {
+    display: none;
+  }
+}
